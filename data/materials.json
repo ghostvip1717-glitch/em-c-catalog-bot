@@ -10626,20 +10626,6 @@
     "thumb": "data/images/emc/ldsp_belyy_loft_u_15_651070_110_lf/1_thumb.webp"
   },
   {
-    "id": "ldsp_belyy_o_lmt",
-    "name": "ЛДСП Белый О  (ЛМТ)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_belyy_o_lmt.html",
-    "image": "data/images/emc/ldsp_belyy_o_lmt/1.webp",
-    "images": [
-      "data/images/emc/ldsp_belyy_o_lmt/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_belyy_o_lmt/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_belyy_o_lmt/1_thumb.webp"
-  },
-  {
     "id": "ldsp_belyy_o_lmt_vlagostoykaya",
     "name": "ЛДСП Белый О  (ЛМТ) влагостойкая",
     "category": "ЛДСП: Россия",
@@ -11282,6 +11268,20 @@
       "data/images/emc/ldsp_glinyanyy_seryy_s_096_re_2_8_2_07_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_glinyanyy_seryy_s_096_re_2_8_2_07_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_grafit_665_ro_2_8_2_07_16mm",
+    "name": "ЛДСП Графит 665 РО 2,8*2,07*16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_grafit_665_ro_2_8_2_07_16mm.html",
+    "image": "data/images/emc/ldsp_grafit_665_ro_2_8_2_07_16mm/1.webp",
+    "images": [
+      "data/images/emc/ldsp_grafit_665_ro_2_8_2_07_16mm/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_grafit_665_ro_2_8_2_07_16mm/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_grafit_665_ro_2_8_2_07_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_grafit_k_lmt",
@@ -12222,34 +12222,6 @@
     "thumb": "data/images/emc/ldsp_dub_shavinigan_u_31199_pr/1_thumb.webp"
   },
   {
-    "id": "ldsp_dub_ekspresiv_bronzovyy_k_090_pw_2_5_1_83_16mm",
-    "name": "ЛДСП Дуб Экспресив Бронзовый К 090 PW 2,5*1,83 16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_ekspresiv_bronzovyy_k_090_pw_2_5_1_83_16mm.html",
-    "image": "data/images/emc/ldsp_dub_ekspresiv_bronzovyy_k_090_pw_2_5_1_83_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_ekspresiv_bronzovyy_k_090_pw_2_5_1_83_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_ekspresiv_bronzovyy_k_090_pw_2_5_1_83_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_ekspresiv_bronzovyy_k_090_pw_2_5_1_83_16mm/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn",
-    "name": "ЛДСП Дуб Экспрессив бронзовый К 090 PW 2500х1830х16мм (Ультрадизайн)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn.html",
-    "image": "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
-  },
-  {
     "id": "ldsp_dub_elison_svetlyy_395_wml_2_8_2_07_16mm",
     "name": "ЛДСП Дуб Элисон светлый 395 WML 2,8*2,07*16мм",
     "category": "ЛДСП: Россия",
@@ -12782,20 +12754,6 @@
     "thumb": "data/images/emc/ldsp_iris_r_lmt/1_thumb.webp"
   },
   {
-    "id": "ldsp_kaylas_u_9713_sm1",
-    "name": "ЛДСП Кайлас U 9713 SM1",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_kaylas_u_9713_sm1.html",
-    "image": "data/images/emc/ldsp_kaylas_u_9713_sm1/1.webp",
-    "images": [
-      "data/images/emc/ldsp_kaylas_u_9713_sm1/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_kaylas_u_9713_sm1/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_kaylas_u_9713_sm1/1_thumb.webp"
-  },
-  {
     "id": "ldsp_kalipso_w_lmt",
     "name": "ЛДСП Калипсо W  (ЛМТ)",
     "category": "ЛДСП: Россия",
@@ -12808,20 +12766,6 @@
       "data/images/emc/ldsp_kalipso_w_lmt/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_kalipso_w_lmt/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_kalipso_t_lmt",
-    "name": "ЛДСП Калипсо Т  (ЛМТ)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_kalipso_t_lmt.html",
-    "image": "data/images/emc/ldsp_kalipso_t_lmt/1.webp",
-    "images": [
-      "data/images/emc/ldsp_kalipso_t_lmt/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_kalipso_t_lmt/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_kalipso_t_lmt/1_thumb.webp"
   },
   {
     "id": "ldsp_kamen_cvetlyy_loft_u_3706_lf",
@@ -20224,20 +20168,6 @@
     "thumb": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
   },
   {
-    "id": "dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_u",
-    "name": "Дуб Сонома Светлый 3025 BS 4200*600*38мм Столешница (У)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_u/1.webp",
-    "images": [
-      "data/images/emc/dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_u/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_u/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_u/1_thumb.webp"
-  },
-  {
     "id": "dub_sonoma_svetlyy_3230_m_3050_600_26_mm_stoleshnitsa_d_",
     "name": "Дуб Сонома светлый 3230 М 3050*600*26 мм  Столешница (Д)",
     "category": "Столешницы: Россия",
@@ -21554,20 +21484,6 @@
     "thumb": "data/images/emc/oliva_zhemchuzhnaya_120_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
-    "id": "oliva_zhemchuzhnaya_120g_mat_3000_600_28_mm_stoleshnitsa_sk",
-    "name": "Олива жемчужная 120Г, мат 3000*600*28 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/oliva_zhemchuzhnaya_120g_mat_3000_600_28_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_28_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_28_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-  },
-  {
     "id": "oliva_zhemchuzhnaya_120g_mat_3000_600_38_mm_stoleshnitsa_sk",
     "name": "Олива жемчужная 120Г, мат 3000*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -21720,20 +21636,6 @@
       "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
-  },
-  {
-    "id": "paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk",
-    "name": "Паладина белая 263, гл 4200*600*38 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
     "id": "paladina_svetlaya_3061_g_3050_600_26_mm_stoleshnitsa_d_",
@@ -22364,20 +22266,6 @@
       "data/images/emc/chernyy_1113_g_3050_600_38mm_stoleshnitsa_dana_/1_thumb.webp"
     ],
     "thumb": "data/images/emc/chernyy_1113_g_3050_600_38mm_stoleshnitsa_dana_/1_thumb.webp"
-  },
-  {
-    "id": "chernyy_tunis_295_gl_3000_600_28_mm_stoleshnitsa_sk",
-    "name": "Черный тунис 295, гл 3000*600*28 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/chernyy_tunis_295_gl_3000_600_28_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/chernyy_tunis_295_gl_3000_600_28_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/chernyy_tunis_295_gl_3000_600_28_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/chernyy_tunis_295_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/chernyy_tunis_295_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
     "id": "chernyy_tunis_295_gl_4200_600_38_mm_stoleshnitsa_sk",
@@ -23078,20 +22966,6 @@
       "data/images/adilet/adilet_aurus-6/1_thumb.webp"
     ],
     "thumb": "data/images/adilet/adilet_aurus-6/1_thumb.webp"
-  },
-  {
-    "id": "adilet_aurus-7",
-    "name": "AURUS 7",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/aurus-7/",
-    "image": "data/images/adilet/adilet_aurus-7/1.webp",
-    "images": [
-      "data/images/adilet/adilet_aurus-7/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_aurus-7/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_aurus-7/1_thumb.webp"
   },
   {
     "id": "adilet_aurus-8",
@@ -25810,76 +25684,6 @@
     "thumb": "data/images/adilet/adilet_olivia-com-5/1_thumb.webp"
   },
   {
-    "id": "adilet_olivia-com-6",
-    "name": "OLIVIA COM 6",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/olivia-com-6/",
-    "image": "data/images/adilet/adilet_olivia-com-6/1.webp",
-    "images": [
-      "data/images/adilet/adilet_olivia-com-6/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_olivia-com-6/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_olivia-com-6/1_thumb.webp"
-  },
-  {
-    "id": "adilet_olivia-com-7",
-    "name": "OLIVIA COM 7",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/olivia-com-7/",
-    "image": "data/images/adilet/adilet_olivia-com-7/1.webp",
-    "images": [
-      "data/images/adilet/adilet_olivia-com-7/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_olivia-com-7/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_olivia-com-7/1_thumb.webp"
-  },
-  {
-    "id": "adilet_omega-01",
-    "name": "OMEGA 01",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/omega-01/",
-    "image": "data/images/adilet/adilet_omega-01/1.webp",
-    "images": [
-      "data/images/adilet/adilet_omega-01/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_omega-01/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_omega-01/1_thumb.webp"
-  },
-  {
-    "id": "adilet_omega-02",
-    "name": "OMEGA 02",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/omega-02/",
-    "image": "data/images/adilet/adilet_omega-02/1.webp",
-    "images": [
-      "data/images/adilet/adilet_omega-02/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_omega-02/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_omega-02/1_thumb.webp"
-  },
-  {
-    "id": "adilet_omega-03",
-    "name": "OMEGA 03",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/omega-03/",
-    "image": "data/images/adilet/adilet_omega-03/1.webp",
-    "images": [
-      "data/images/adilet/adilet_omega-03/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_omega-03/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_omega-03/1_thumb.webp"
-  },
-  {
     "id": "adilet_omega-04",
     "name": "OMEGA 04",
     "category": "Ткани: Велюр",
@@ -25892,48 +25696,6 @@
       "data/images/adilet/adilet_omega-04/1_thumb.webp"
     ],
     "thumb": "data/images/adilet/adilet_omega-04/1_thumb.webp"
-  },
-  {
-    "id": "adilet_omega-05",
-    "name": "OMEGA 05",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/omega-05/",
-    "image": "data/images/adilet/adilet_omega-05/1.webp",
-    "images": [
-      "data/images/adilet/adilet_omega-05/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_omega-05/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_omega-05/1_thumb.webp"
-  },
-  {
-    "id": "adilet_omega-06",
-    "name": "OMEGA 06",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/omega-06/",
-    "image": "data/images/adilet/adilet_omega-06/1.webp",
-    "images": [
-      "data/images/adilet/adilet_omega-06/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_omega-06/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_omega-06/1_thumb.webp"
-  },
-  {
-    "id": "adilet_omega-07",
-    "name": "OMEGA 07",
-    "category": "Ткани: Велюр",
-    "url": "https://adilet.net/all/omega-07/",
-    "image": "data/images/adilet/adilet_omega-07/1.webp",
-    "images": [
-      "data/images/adilet/adilet_omega-07/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_omega-07/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_omega-07/1_thumb.webp"
   },
   {
     "id": "adilet_onyx-01",
@@ -27448,20 +27210,6 @@
     "thumb": "data/images/adilet/adilet_velvet-8/1_thumb.webp"
   },
   {
-    "id": "adilet_bentli-01",
-    "name": "BENTLI 01",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bentli-01/",
-    "image": "data/images/adilet/adilet_bentli-01/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bentli-01/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bentli-01/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bentli-01/1_thumb.webp"
-  },
-  {
     "id": "adilet_bentli-02",
     "name": "BENTLI 02",
     "category": "Ткани: Искусственная замша",
@@ -27490,20 +27238,6 @@
     "thumb": "data/images/adilet/adilet_bentli-03/1_thumb.webp"
   },
   {
-    "id": "adilet_bentli-04",
-    "name": "BENTLI 04",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bentli-04/",
-    "image": "data/images/adilet/adilet_bentli-04/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bentli-04/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bentli-04/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bentli-04/1_thumb.webp"
-  },
-  {
     "id": "adilet_bentli-05",
     "name": "BENTLI 05",
     "category": "Ткани: Искусственная замша",
@@ -27518,34 +27252,6 @@
     "thumb": "data/images/adilet/adilet_bentli-05/1_thumb.webp"
   },
   {
-    "id": "adilet_bentli-06",
-    "name": "BENTLI 06",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bentli-06/",
-    "image": "data/images/adilet/adilet_bentli-06/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bentli-06/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bentli-06/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bentli-06/1_thumb.webp"
-  },
-  {
-    "id": "adilet_bentli-07",
-    "name": "BENTLI 07",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bentli-07/",
-    "image": "data/images/adilet/adilet_bentli-07/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bentli-07/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bentli-07/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bentli-07/1_thumb.webp"
-  },
-  {
     "id": "adilet_bentli-08",
     "name": "BENTLI 08",
     "category": "Ткани: Искусственная замша",
@@ -27558,20 +27264,6 @@
       "data/images/adilet/adilet_bentli-08/1_thumb.webp"
     ],
     "thumb": "data/images/adilet/adilet_bentli-08/1_thumb.webp"
-  },
-  {
-    "id": "adilet_bugatti-01",
-    "name": "BUGATTI 01",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bugatti-01/",
-    "image": "data/images/adilet/adilet_bugatti-01/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bugatti-01/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bugatti-01/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bugatti-01/1_thumb.webp"
   },
   {
     "id": "adilet_bugatti-02",
@@ -27602,118 +27294,6 @@
     "thumb": "data/images/adilet/adilet_bugatti-03/1_thumb.webp"
   },
   {
-    "id": "adilet_bugatti-04",
-    "name": "BUGATTI 04",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bugatti-04/",
-    "image": "data/images/adilet/adilet_bugatti-04/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bugatti-04/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bugatti-04/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bugatti-04/1_thumb.webp"
-  },
-  {
-    "id": "adilet_bugatti-05",
-    "name": "BUGATTI 05",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/bugatti-05/",
-    "image": "data/images/adilet/adilet_bugatti-05/1.webp",
-    "images": [
-      "data/images/adilet/adilet_bugatti-05/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_bugatti-05/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_bugatti-05/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-1",
-    "name": "DAKAR 1",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-1/",
-    "image": "data/images/adilet/adilet_dakar-1/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-1/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-1/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-1/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-2",
-    "name": "DAKAR 2",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-2/",
-    "image": "data/images/adilet/adilet_dakar-2/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-2/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-2/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-2/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-3",
-    "name": "DAKAR 3",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-3/",
-    "image": "data/images/adilet/adilet_dakar-3/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-3/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-3/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-3/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-4",
-    "name": "DAKAR 4",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-4/",
-    "image": "data/images/adilet/adilet_dakar-4/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-4/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-4/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-4/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-5",
-    "name": "DAKAR 5",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-5/",
-    "image": "data/images/adilet/adilet_dakar-5/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-5/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-5/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-5/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-6",
-    "name": "DAKAR 6",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-6/",
-    "image": "data/images/adilet/adilet_dakar-6/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-6/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-6/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-6/1_thumb.webp"
-  },
-  {
     "id": "adilet_dakar-7",
     "name": "DAKAR 7",
     "category": "Ткани: Искусственная замша",
@@ -27726,20 +27306,6 @@
       "data/images/adilet/adilet_dakar-7/1_thumb.webp"
     ],
     "thumb": "data/images/adilet/adilet_dakar-7/1_thumb.webp"
-  },
-  {
-    "id": "adilet_dakar-8",
-    "name": "DAKAR 8",
-    "category": "Ткани: Искусственная замша",
-    "url": "https://adilet.net/all/dakar-8/",
-    "image": "data/images/adilet/adilet_dakar-8/1.webp",
-    "images": [
-      "data/images/adilet/adilet_dakar-8/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_dakar-8/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_dakar-8/1_thumb.webp"
   },
   {
     "id": "adilet_enzo-1",
@@ -28244,20 +27810,6 @@
       "data/images/adilet/adilet_avenir-plus-15/1_thumb.webp"
     ],
     "thumb": "data/images/adilet/adilet_avenir-plus-15/1_thumb.webp"
-  },
-  {
-    "id": "adilet_avenir-plus-19",
-    "name": "AVENIR PLUS 19",
-    "category": "Ткани: Искусственная кожа",
-    "url": "https://adilet.net/all/avenir-plus-19/",
-    "image": "data/images/adilet/adilet_avenir-plus-19/1.webp",
-    "images": [
-      "data/images/adilet/adilet_avenir-plus-19/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_avenir-plus-19/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_avenir-plus-19/1_thumb.webp"
   },
   {
     "id": "adilet_avenir-plus-25",
@@ -29870,20 +29422,6 @@
     "thumb": "data/images/adilet/adilet_chester-2/1_thumb.webp"
   },
   {
-    "id": "adilet_chester-3",
-    "name": "CHESTER 3",
-    "category": "Ткани: Рогожка",
-    "url": "https://adilet.net/all/chester-3/",
-    "image": "data/images/adilet/adilet_chester-3/1.webp",
-    "images": [
-      "data/images/adilet/adilet_chester-3/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_chester-3/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_chester-3/1_thumb.webp"
-  },
-  {
     "id": "adilet_chester-4",
     "name": "CHESTER 4",
     "category": "Ткани: Рогожка",
@@ -29980,34 +29518,6 @@
       "data/images/adilet/adilet_cuba-3/1_thumb.webp"
     ],
     "thumb": "data/images/adilet/adilet_cuba-3/1_thumb.webp"
-  },
-  {
-    "id": "adilet_cuba-4",
-    "name": "CUBA 4",
-    "category": "Ткани: Рогожка",
-    "url": "https://adilet.net/all/cuba-4/",
-    "image": "data/images/adilet/adilet_cuba-4/1.webp",
-    "images": [
-      "data/images/adilet/adilet_cuba-4/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_cuba-4/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_cuba-4/1_thumb.webp"
-  },
-  {
-    "id": "adilet_cuba-5",
-    "name": "CUBA 5",
-    "category": "Ткани: Рогожка",
-    "url": "https://adilet.net/all/cuba-5/",
-    "image": "data/images/adilet/adilet_cuba-5/1.webp",
-    "images": [
-      "data/images/adilet/adilet_cuba-5/1.webp"
-    ],
-    "thumbs": [
-      "data/images/adilet/adilet_cuba-5/1_thumb.webp"
-    ],
-    "thumb": "data/images/adilet/adilet_cuba-5/1_thumb.webp"
   },
   {
     "id": "adilet_cuba-6",
