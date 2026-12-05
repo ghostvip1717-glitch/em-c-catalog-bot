@@ -5211,7 +5211,7 @@
   },
   {
     "id": "interstone_gq-444m-timeless-classic",
-    "name": "GQ 444M Timeless Ð¡lassic",
+    "name": "GQ 444M Timeless Сlassic",
     "category": "Кварцевый камень GRANDEX Quartz",
     "url": "https://interstone.kz/stones/kvarcevyy-kamen/grandex-quartz/colors/gq-444m-timeless-classic",
     "image": "data/images/interstone/interstone_gq-444m-timeless-classic/1.webp",
@@ -11688,20 +11688,6 @@
       "data/images/emc/ldsp_dub_kanon_u_2157_pr/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_dub_kanon_u_2157_pr/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm",
-    "name": "ЛДСП Дуб Кастелло Медовый К 358 PW 2,8*2,07 *16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm.html",
-    "image": "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_kastello_seryy_k_357_pw_2_8_2_07_16mm",
