@@ -9066,20 +9066,6 @@
     "thumb": "data/images/profikz/profikz_61997/1_thumb.webp"
   },
   {
-    "id": "profikz_45087",
-    "name": "ЛДСП 2800*2070*16 Синий дымчатый",
-    "category": "ЛДСП: Австрия (Egger)",
-    "url": "https://profikz.kz/catalog/egger/listovye_materialy/ldsp_lmdf_egger/45087/",
-    "image": "data/images/profikz/profikz_45087/1.webp",
-    "images": [
-      "data/images/profikz/profikz_45087/1.webp"
-    ],
-    "thumbs": [
-      "data/images/profikz/profikz_45087/1_thumb.webp"
-    ],
-    "thumb": "data/images/profikz/profikz_45087/1_thumb.webp"
-  },
-  {
     "id": "profikz_45073",
     "name": "ЛДСП 2800*2070*16 Синий дымчатый",
     "category": "ЛДСП: Австрия (Egger)",
@@ -9092,6 +9078,20 @@
       "data/images/profikz/profikz_45073/1_thumb.webp"
     ],
     "thumb": "data/images/profikz/profikz_45073/1_thumb.webp"
+  },
+  {
+    "id": "profikz_45087",
+    "name": "ЛДСП 2800*2070*16 Синий дымчатый",
+    "category": "ЛДСП: Австрия (Egger)",
+    "url": "https://profikz.kz/catalog/egger/listovye_materialy/ldsp_lmdf_egger/45087/",
+    "image": "data/images/profikz/profikz_45087/1.webp",
+    "images": [
+      "data/images/profikz/profikz_45087/1.webp"
+    ],
+    "thumbs": [
+      "data/images/profikz/profikz_45087/1_thumb.webp"
+    ],
+    "thumb": "data/images/profikz/profikz_45087/1_thumb.webp"
   },
   {
     "id": "profikz_61968",
@@ -11102,6 +11102,20 @@
     "thumb": "data/images/emc/ldsp_gikori_kingston_579_wml2_8_2_07_16mm/1_thumb.webp"
   },
   {
+    "id": "ldsp_gikori_rokford_naturalnyy_k_086_pw_2_8_2_07_16mm",
+    "name": "ЛДСП Гикори Рокфорд Натуральный К 086 PW 2,8*2,07 16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_gikori_rokford_naturalnyy_k_086_pw_2_8_2_07_16mm.html",
+    "image": "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_pw_2_8_2_07_16mm/1.webp",
+    "images": [
+      "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_pw_2_8_2_07_16mm/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_pw_2_8_2_07_16mm/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_pw_2_8_2_07_16mm/1_thumb.webp"
+  },
+  {
     "id": "ldsp_gikori_rokford_svetlyy_k_085_pw_2_5_1_83_16mm",
     "name": "ЛДСП Гикори Рокфорд Светлый К 085 PW 2,5*1,83 *16мм",
     "category": "ЛДСП: Россия",
@@ -11128,6 +11142,20 @@
       "data/images/emc/ldsp_gikori_rokford_temnyy_k_087_pw_2_5_1_83_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_gikori_rokford_temnyy_k_087_pw_2_5_1_83_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_gikori_rokford_naturalnyy_k_086_rw_2800_2070_16mm_ultradizayn",
+    "name": "ЛДСП Гикори Рокфорд натуральный К 086 РW  2800*2070*16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_gikori_rokford_naturalnyy_k_086_rw_2800_2070_16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_rw_2800_2070_16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_rw_2800_2070_16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_rw_2800_2070_16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_gikori_rokford_naturalnyy_k_086_rw_2800_2070_16mm_ultradizayn/1_thumb.webp"
   },
   {
     "id": "ldsp_glinyanyy_seryy_s_096_re_2_8_2_07_16mm",
@@ -11380,20 +11408,6 @@
       "data/images/emc/ldsp_dub_vertsaska_u_2130_pr/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_dub_vertsaska_u_2130_pr/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_dub_vodan_u_604_pr_2_50kh1_83_16mm",
-    "name": "ЛДСП Дуб Водан U 604 PR 2,50х1,83 16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_vodan_u_604_pr_2_50kh1_83_16mm.html",
-    "image": "data/images/emc/ldsp_dub_vodan_u_604_pr_2_50kh1_83_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_vodan_u_604_pr_2_50kh1_83_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_vodan_u_604_pr_2_50kh1_83_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_vodan_u_604_pr_2_50kh1_83_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_vodan_u_604_pr_2_75kh1_83_16mm",
@@ -11690,6 +11704,34 @@
     "thumb": "data/images/emc/ldsp_dub_kanon_u_2157_pr/1_thumb.webp"
   },
   {
+    "id": "ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm",
+    "name": "ЛДСП Дуб Кастелло Медовый К 358 PW 2,8*2,07 *16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm.html",
+    "image": "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1.webp",
+    "images": [
+      "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2_8_2_07_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_dub_kastello_medovyy_k_358_pw_2800_2070_16mm_ultradizayn",
+    "name": "ЛДСП Дуб Кастелло Медовый К 358 PW 2800*2070*16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_kastello_medovyy_k_358_pw_2800_2070_16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2800_2070_16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2800_2070_16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2800_2070_16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_dub_kastello_medovyy_k_358_pw_2800_2070_16mm_ultradizayn/1_thumb.webp"
+  },
+  {
     "id": "ldsp_dub_kastello_seryy_k_357_pw_2_8_2_07_16mm",
     "name": "ЛДСП Дуб Кастелло Серый К 357 PW 2,8*2,07 *16мм",
     "category": "ЛДСП: Россия",
@@ -11816,6 +11858,20 @@
     "thumb": "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2_75kh1_83_16mm/1_thumb.webp"
   },
   {
+    "id": "ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp",
+    "name": "ЛДСП Дуб Крафт табачный К 004 PW 2750х1830х16мм (Ультрадекор ДСП)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp.html",
+    "image": "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1.webp",
+    "images": [
+      "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1_thumb.webp"
+  },
+  {
     "id": "ldsp_dub_monastyrskiy_ems",
     "name": "ЛДСП Дуб Монастырский (ЕМС)",
     "category": "ЛДСП: Россия",
@@ -11898,6 +11954,20 @@
       "data/images/emc/ldsp_dub_novgorodskiy_pesochnyy_d_319_w04_2800kh2070kh16mm_std/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_dub_novgorodskiy_pesochnyy_d_319_w04_2800kh2070kh16mm_std/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_dub_provans_390_swn_2_8_2_07_16mm",
+    "name": "ЛДСП Дуб Прованс 390 SWN 2,8*2,07*16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_provans_390_swn_2_8_2_07_16mm.html",
+    "image": "data/images/emc/ldsp_dub_provans_390_swn_2_8_2_07_16mm/1.webp",
+    "images": [
+      "data/images/emc/ldsp_dub_provans_390_swn_2_8_2_07_16mm/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_dub_provans_390_swn_2_8_2_07_16mm/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_dub_provans_390_swn_2_8_2_07_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_santana_5521_pw_2800_2070_16mm_ultradizayn",
@@ -12040,20 +12110,6 @@
     "thumb": "data/images/emc/ldsp_dub_khelen_g_703_sn_2_8_2_07_16mm/1_thumb.webp"
   },
   {
-    "id": "ldsp_dub_chesterfild_ems_k",
-    "name": "ЛДСП Дуб Честерфилд (ЕМС) к",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_chesterfild_ems_k.html",
-    "image": "data/images/emc/ldsp_dub_chesterfild_ems_k/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_chesterfild_ems_k/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_chesterfild_ems_k/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_chesterfild_ems_k/1_thumb.webp"
-  },
-  {
     "id": "ldsp_dub_chesterfild_003_chfmk_tisnenie_wood_line",
     "name": "ЛДСП Дуб Честерфильд 003 (ЧФМК) (тиснение  Wood line)",
     "category": "ЛДСП: Россия",
@@ -12080,6 +12136,20 @@
       "data/images/emc/ldsp_dub_shavinigan_u_31199_pr/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_dub_shavinigan_u_31199_pr/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn",
+    "name": "ЛДСП Дуб Экспрессив бронзовый К 090 PW 2500х1830х16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_dub_ekspressiv_bronzovyy_k_090_pw_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_elison_svetlyy_395_wml_2_8_2_07_16mm",
@@ -12740,6 +12810,20 @@
     "thumb": "data/images/emc/ldsp_kashemir_chfmk/1_thumb.webp"
   },
   {
+    "id": "ldsp_kashemir_5981_bs_2750_1830_16mm_tisn_byuro_stil_igorevskiy_f_l",
+    "name": "ЛДСП Кашемир 5981 BS 2750*1830*16мм (тисн. - Бюро стиль) (Игоревский ф-л)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_kashemir_5981_bs_2750_1830_16mm_tisn_byuro_stil_igorevskiy_f_l.html",
+    "image": "data/images/emc/ldsp_kashemir_5981_bs_2750_1830_16mm_tisn_byuro_stil_igorevskiy_f_l/1.webp",
+    "images": [
+      "data/images/emc/ldsp_kashemir_5981_bs_2750_1830_16mm_tisn_byuro_stil_igorevskiy_f_l/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_kashemir_5981_bs_2750_1830_16mm_tisn_byuro_stil_igorevskiy_f_l/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_kashemir_5981_bs_2750_1830_16mm_tisn_byuro_stil_igorevskiy_f_l/1_thumb.webp"
+  },
+  {
     "id": "ldsp_kashemir_5981_vs_2_50kh1_83_16mm",
     "name": "ЛДСП Кашемир 5981 ВS  2,50х1,83 16мм",
     "category": "ЛДСП: Россия",
@@ -12752,6 +12836,20 @@
       "data/images/emc/ldsp_kashemir_5981_vs_2_50kh1_83_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_kashemir_5981_vs_2_50kh1_83_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_kashemir_5981_re_2_75kh1_83_16mm",
+    "name": "ЛДСП Кашемир 5981 РЕ 2,75х1,83 16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_kashemir_5981_re_2_75kh1_83_16mm.html",
+    "image": "data/images/emc/ldsp_kashemir_5981_re_2_75kh1_83_16mm/1.webp",
+    "images": [
+      "data/images/emc/ldsp_kashemir_5981_re_2_75kh1_83_16mm/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_kashemir_5981_re_2_75kh1_83_16mm/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_kashemir_5981_re_2_75kh1_83_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_kvarts_kolskiy_smolyanoy_f_407_f02_2800kh2070kh16mm_std_",
@@ -12934,20 +13032,6 @@
       "data/images/emc/ldsp_lyen_tverskoy_seryy_f_404_t01_2800kh2070kh16mm_std/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_lyen_tverskoy_seryy_f_404_t01_2800kh2070kh16mm_std/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_marsala_s_911_bs_2800_2070_16mm",
-    "name": "ЛДСП Марсала С 911 BS 2800*2070*16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_marsala_s_911_bs_2800_2070_16mm.html",
-    "image": "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_martsipan_k_lmt",
@@ -13440,20 +13524,6 @@
     "thumb": "data/images/emc/ldsp_pasifay_chfmk/1_thumb.webp"
   },
   {
-    "id": "ldsp_persidskiy_zhemchug_810_ro_2_8_2_07_16mm",
-    "name": "ЛДСП Персидский жемчуг 810 РО 2,8*2,07*16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_persidskiy_zhemchug_810_ro_2_8_2_07_16mm.html",
-    "image": "data/images/emc/ldsp_persidskiy_zhemchug_810_ro_2_8_2_07_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_persidskiy_zhemchug_810_ro_2_8_2_07_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_persidskiy_zhemchug_810_ro_2_8_2_07_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_persidskiy_zhemchug_810_ro_2_8_2_07_16mm/1_thumb.webp"
-  },
-  {
     "id": "ldsp_pikar_ems",
     "name": "ЛДСП Пикар (ЕМС)",
     "category": "ЛДСП: Россия",
@@ -13620,20 +13690,6 @@
       "data/images/emc/ldsp_satin_7045_re_2800kh2070kh16mm_ultradizayn/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_satin_7045_re_2800kh2070kh16mm_ultradizayn/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_svetlo_seryy_chfmk",
-    "name": "ЛДСП Светло - серый (ЧФМК)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_svetlo_seryy_chfmk.html",
-    "image": "data/images/emc/ldsp_svetlo_seryy_chfmk/1.webp",
-    "images": [
-      "data/images/emc/ldsp_svetlo_seryy_chfmk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_svetlo_seryy_chfmk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_svetlo_seryy_chfmk/1_thumb.webp"
   },
   {
     "id": "ldsp_svetlyy_zelenyy_s_322_su_2800_2070_16mm_ultradizayn",
@@ -13872,6 +13928,20 @@
       "data/images/emc/ldsp_slanets_altayskiy_snezhnyy_f_416_f02_2800kh2070kh16mm_std_/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_slanets_altayskiy_snezhnyy_f_416_f02_2800kh2070kh16mm_std_/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_slonovaya_kost_s_341_pe_2500kh1830kh16mm_ultradizayn",
+    "name": "ЛДСП Слоновая кость С 341 PЕ 2500х1830х16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_slonovaya_kost_s_341_pe_2500kh1830kh16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_slonovaya_kost_s_341_pe_2500kh1830kh16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_slonovaya_kost_s_341_pe_2500kh1830kh16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_slonovaya_kost_s_341_pe_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_slonovaya_kost_s_341_pe_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
   },
   {
     "id": "ldsp_slonovaya_kost_s_341_re_2750_1830_16mm_shagren_igorevskiy_f_l",
@@ -14126,6 +14196,20 @@
     "thumb": "data/images/emc/ldsp_terrakota_u_1606_re/1_thumb.webp"
   },
   {
+    "id": "ldsp_titan_3894_pe_2500kh1830kh16mm_ultradizayn",
+    "name": "ЛДСП Титан  3894 PЕ 2500х1830х16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_titan_3894_pe_2500kh1830kh16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_titan_3894_pe_2500kh1830kh16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_titan_3894_pe_2500kh1830kh16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_titan_3894_pe_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_titan_3894_pe_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+  },
+  {
     "id": "ldsp_transilvaniya_k_lmt",
     "name": "ЛДСП Трансильвания К  (ЛМТ)",
     "category": "ЛДСП: Россия",
@@ -14222,20 +14306,6 @@
       "data/images/emc/ldsp_uni_nero_chfmk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_uni_nero_chfmk/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_fayerstoun_ems",
-    "name": "ЛДСП Файерстоун (ЕМС)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_fayerstoun_ems.html",
-    "image": "data/images/emc/ldsp_fayerstoun_ems/1.webp",
-    "images": [
-      "data/images/emc/ldsp_fayerstoun_ems/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_fayerstoun_ems/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_fayerstoun_ems/1_thumb.webp"
   },
   {
     "id": "ldsp_feba_chfmk",
@@ -14600,6 +14670,20 @@
       "data/images/emc/ldsp_yasen_tverskoy_rzhanoy_d_306_w01_2800kh2070kh16mm_std_/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_yasen_tverskoy_rzhanoy_d_306_w01_2800kh2070kh16mm_std_/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_yasen_shimo_temnyy_3357_pr_2500kh1830kh16mm_ultradizayn",
+    "name": "ЛДСП Ясень Шимо темный 3357 PR 2500х1830х16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_yasen_shimo_temnyy_3357_pr_2500kh1830kh16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_yasen_shimo_temnyy_3357_pr_2500kh1830kh16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_yasen_shimo_temnyy_3357_pr_2500kh1830kh16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_yasen_shimo_temnyy_3357_pr_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_yasen_shimo_temnyy_3357_pr_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
   },
   {
     "id": "ldsp_yasen_ankor_belyy_chfmk",
@@ -18992,6 +19076,20 @@
     "thumb": "data/images/emc/antichnyy_mramor_3077_m_4200_600_38mm_stoleshnitsa_d_/1_thumb.webp"
   },
   {
+    "id": "argus_svetlyy_43_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Аргус светлый 43, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/argus_svetlyy_43_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/argus_svetlyy_43_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/argus_svetlyy_43_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/argus_svetlyy_43_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/argus_svetlyy_43_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "argus_svetlyy_43_mat_3000_600_28_mm_stoleshnitsa_sk",
     "name": "Аргус светлый 43, мат 3000*600*28 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19132,6 +19230,20 @@
     "thumb": "data/images/emc/belyy_10_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "belyy_10_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Белый 10, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/belyy_10_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/belyy_10_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/belyy_10_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/belyy_10_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/belyy_10_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "belyy_10_gl_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Белый 10, гл 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19144,6 +19256,34 @@
       "data/images/emc/belyy_10_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/belyy_10_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "belyy_10_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Белый 10, гл 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/belyy_10_gl_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/belyy_10_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/belyy_10_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/belyy_10_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/belyy_10_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
+    "id": "belyy_10_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Белый 10, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/belyy_10_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/belyy_10_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/belyy_10_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/belyy_10_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/belyy_10_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "belyy_10_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -19174,6 +19314,20 @@
     "thumb": "data/images/emc/belyy_10_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "belyy_10_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Белый 10, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/belyy_10_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/belyy_10_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/belyy_10_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/belyy_10_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/belyy_10_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "belyy_10_mat_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Белый 10, мат 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19186,6 +19340,20 @@
       "data/images/emc/belyy_10_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/belyy_10_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "belyy_10_mat_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Белый 10, мат 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/belyy_10_mat_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/belyy_10_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/belyy_10_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/belyy_10_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/belyy_10_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "belyy_1011_m_3050_600_26_mm_stoleshnitsa_d_k",
@@ -19256,6 +19424,20 @@
       "data/images/emc/belyy_kaspiy_76_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/belyy_kaspiy_76_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "belyy_kaspiy_76_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Белый каспий 76, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/belyy_kaspiy_76_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/belyy_kaspiy_76_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/belyy_kaspiy_76_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/belyy_kaspiy_76_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/belyy_kaspiy_76_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "belyy_kaspiy_76_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -19342,6 +19524,20 @@
     "thumb": "data/images/emc/bereza_sandal_521_sp_3050kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
   },
   {
+    "id": "berill_155_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Берилл 155, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/berill_155_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/berill_155_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/berill_155_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/berill_155_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/berill_155_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "berill_155_mat_3000_600_28_mm_stoleshnitsa_sk",
     "name": "Берилл 155, мат 3000*600*28 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19370,6 +19566,20 @@
     "thumb": "data/images/emc/berill_155_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "berill_155_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Берилл 155, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/berill_155_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/berill_155_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/berill_155_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/berill_155_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/berill_155_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "berill_bezhevyy_156_gl_3000_600_28_mm_stoleshnitsa_sk",
     "name": "Берилл бежевый 156,  гл 3000*600*28 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19382,6 +19592,34 @@
       "data/images/emc/berill_bezhevyy_156_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/berill_bezhevyy_156_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "berill_bezhevyy_156_gl_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Берилл бежевый 156, гл 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/berill_bezhevyy_156_gl_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/berill_bezhevyy_156_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/berill_bezhevyy_156_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/berill_bezhevyy_156_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/berill_bezhevyy_156_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
+    "id": "berill_bezhevyy_156_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Берилл бежевый 156, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/berill_bezhevyy_156_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/berill_bezhevyy_156_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/berill_bezhevyy_156_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/berill_bezhevyy_156_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/berill_bezhevyy_156_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "berill_bezhevyy_156_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -19410,6 +19648,20 @@
       "data/images/emc/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Берилл бежевый 156, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/berill_bezhevyy_156_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "beton_7093_e_3050_600_28_mm_stoleshnitsa_kedr_3",
@@ -19496,6 +19748,20 @@
     "thumb": "data/images/emc/braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k/1_thumb.webp"
   },
   {
+    "id": "brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Бриллиант белый 400Б, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "bronzovyy_kaspiy_75_mat_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Бронзовый Каспий 75, мат 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19538,6 +19804,48 @@
     "thumb": "data/images/emc/veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk",
+    "name": "Венето светлый 246, гл 3000*600*38 мм Столешница ЭТАЛОН ПЛЮС (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk.html",
+    "image": "data/images/emc/veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp",
+    "images": [
+      "data/images/emc/veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/veneto_svetlyy_246_gl_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
+  },
+  {
+    "id": "veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk",
+    "name": "Венето светлый 246SN, мат 3000*600*38 мм Столешница ЭТАЛОН ПЛЮС (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk.html",
+    "image": "data/images/emc/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp",
+    "images": [
+      "data/images/emc/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
+  },
+  {
+    "id": "veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk",
+    "name": "Венето светлый 246SN, мат 4200*600*38 мм Столешница ЭТАЛОН ПЛЮС (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk.html",
+    "image": "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp",
+    "images": [
+      "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
+  },
+  {
     "id": "versal190_gl_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Версаль190, гл 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19550,6 +19858,20 @@
       "data/images/emc/versal190_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/versal190_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Версаль190, гл 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "vulkanicheskiy_pesok_216t_mat_3000_600_38_mm_stoleshnitsa_sk",
@@ -19622,6 +19944,20 @@
     "thumb": "data/images/emc/granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Гранит черный 26, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/granit_chernyy_26_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Гранит черный 26, гл 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -19634,6 +19970,20 @@
       "data/images/emc/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Гранит черный 26, гл 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/granit_chernyy_26_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "granit_chernyy_26_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -19676,6 +20026,20 @@
       "data/images/emc/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Дуб Бунратти 100Ш мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_bunratti_100sh_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "dub_bunratti_100sh_mat_4200_600_38_mm_stoleshnitsa_sk",
@@ -19746,6 +20110,34 @@
       "data/images/emc/dub_vodan_u604_bs_4200_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_vodan_u604_bs_4200_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
+  },
+  {
+    "id": "dub_votan_111_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Дуб Вотан 111, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_votan_111_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/dub_votan_111_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/dub_votan_111_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_votan_111_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_votan_111_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
+    "id": "dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Дуб Вотан 111, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -19830,20 +20222,6 @@
       "data/images/emc/dub_votan_7052_fl_4100kh600kh38_mm_stoleshnitsa_kedr_4/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_votan_7052_fl_4100kh600kh38_mm_stoleshnitsa_kedr_4/1_thumb.webp"
-  },
-  {
-    "id": "dub_votan_7052_s_3050kh600kh38_mm_stoleshnitsa_kedr_4",
-    "name": "Дуб Вотан 7052/S 3050х600х38 мм  Столешница (Кедр) /4",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/dub_votan_7052_s_3050kh600kh38_mm_stoleshnitsa_kedr_4.html",
-    "image": "data/images/emc/dub_votan_7052_s_3050kh600kh38_mm_stoleshnitsa_kedr_4/1.webp",
-    "images": [
-      "data/images/emc/dub_votan_7052_s_3050kh600kh38_mm_stoleshnitsa_kedr_4/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/dub_votan_7052_s_3050kh600kh38_mm_stoleshnitsa_kedr_4/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/dub_votan_7052_s_3050kh600kh38_mm_stoleshnitsa_kedr_4/1_thumb.webp"
   },
   {
     "id": "dub_delano_naturalnyy_2094_tl_3050kh600kh38_mm_stoleshnitsa_kedr_1",
@@ -20140,6 +20518,20 @@
     "thumb": "data/images/emc/dub_kera_2075_m_4200_600_38_mm_stoleshnitsa_d_k/1_thumb.webp"
   },
   {
+    "id": "dub_korsika_svetlaya_232p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Дуб корсика светлая 232П, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_korsika_svetlaya_232p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/dub_korsika_svetlaya_232p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/dub_korsika_svetlaya_232p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_korsika_svetlaya_232p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_korsika_svetlaya_232p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "dub_korsika_svetlaya_232p_mat_3000_600_38_mm_stoleshnitsa_sk",
     "name": "Дуб корсика светлая 232п мат 3000*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -20208,6 +20600,34 @@
       "data/images/emc/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Дуб мелвилл 97, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_melvill_97_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
+    "id": "dub_niagara_30p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Дуб ниагара 30П, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_niagara_30p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/dub_niagara_30p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/dub_niagara_30p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_niagara_30p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_niagara_30p_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "dub_niagara_30p_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -20462,6 +20882,20 @@
     "thumb": "data/images/emc/korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Королевский опал 183, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "korolevskiy_opal_706_1_gl_3000kh600kh38_mm_stoleshnitsa_prof_standart_4",
     "name": "Королевский опал 706/1  Гл 3000х600х38 мм  Столешница Проф-Стандарт /4",
     "category": "Столешницы: Россия",
@@ -20502,6 +20936,20 @@
       "data/images/emc/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Королевский опал светлый 182, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/korolevskiy_opal_svetlyy_182_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "korolevskiy_opal_svetlyy_2705_cr_3050_600_38mm_stoleshnitsa_ultradizayn",
@@ -20588,20 +21036,6 @@
     "thumb": "data/images/emc/kungur_mramor_921_1_gl_3050kh600kh38_mm_stoleshnitsa_kedr_4/1_thumb.webp"
   },
   {
-    "id": "lavant_s569_cr_3050_600_38mm_stoleshnitsa_u",
-    "name": "Лавант С569 CR 3050*600*38мм Столешница (У)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/lavant_s569_cr_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/lavant_s569_cr_3050_600_38mm_stoleshnitsa_u/1.webp",
-    "images": [
-      "data/images/emc/lavant_s569_cr_3050_600_38mm_stoleshnitsa_u/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/lavant_s569_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/lavant_s569_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
-  },
-  {
     "id": "lavant_s569_cr_3050_600_38mm_stoleshnitsa_ultradizayn",
     "name": "Лавант С569 CR 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
@@ -20644,6 +21078,20 @@
     "thumb": "data/images/emc/luna_5141_mn_3050kh600kh38_mm_stoleshnitsa_kedr_5/1_thumb.webp"
   },
   {
+    "id": "luna_99o_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Луна 99О, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/luna_99o_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/luna_99o_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/luna_99o_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/luna_99o_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/luna_99o_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "luna_99o_mat_3000_600_28_mm_stoleshnitsa_sk",
     "name": "Луна 99О, мат 3000*600*28 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -20672,6 +21120,20 @@
     "thumb": "data/images/emc/luna_99o_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "luna_99o_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Луна 99О, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/luna_99o_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/luna_99o_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/luna_99o_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/luna_99o_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/luna_99o_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "luna_99o_mat_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Луна 99О, мат 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -20684,6 +21146,20 @@
       "data/images/emc/luna_99o_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/luna_99o_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "luna_99o_mat_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Луна 99О, мат 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/luna_99o_mat_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/luna_99o_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/luna_99o_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/luna_99o_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/luna_99o_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "madrid_3083_g_3050_600_26_mm_stoleshnitsa_d_",
@@ -20714,6 +21190,20 @@
     "thumb": "data/images/emc/madrid_3083_m_4200_600_38mm_stoleshnitsa_d_/1_thumb.webp"
   },
   {
+    "id": "markvina_20_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Марквина 20, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/markvina_20_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/markvina_20_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/markvina_20_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/markvina_20_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/markvina_20_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "maui_3168_kr_3050kh600kh38_mm_stoleshnitsa_kedr_2",
     "name": "Мауи 3168/КР 3050х600х38 мм Столешница (Кедр)/2",
     "category": "Столешницы: Россия",
@@ -20726,20 +21216,6 @@
       "data/images/emc/maui_3168_kr_3050kh600kh38_mm_stoleshnitsa_kedr_2/1_thumb.webp"
     ],
     "thumb": "data/images/emc/maui_3168_kr_3050kh600kh38_mm_stoleshnitsa_kedr_2/1_thumb.webp"
-  },
-  {
-    "id": "metropolitan_2046_m_3050_600_26_mm_stoleshnitsa_d_k",
-    "name": "Метрополитан 2046 М 3050*600*26 мм Столешница (Д) к",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/metropolitan_2046_m_3050_600_26_mm_stoleshnitsa_d_k.html",
-    "image": "data/images/emc/metropolitan_2046_m_3050_600_26_mm_stoleshnitsa_d_k/1.webp",
-    "images": [
-      "data/images/emc/metropolitan_2046_m_3050_600_26_mm_stoleshnitsa_d_k/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/metropolitan_2046_m_3050_600_26_mm_stoleshnitsa_d_k/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/metropolitan_2046_m_3050_600_26_mm_stoleshnitsa_d_k/1_thumb.webp"
   },
   {
     "id": "metropolitan_2046_m_3050_600_38mm_stoleshnitsa_d_k",
@@ -20852,6 +21328,20 @@
       "data/images/emc/mramor_italyanskiy_60_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/mramor_italyanskiy_60_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Мрамор Итальянский 60, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -21106,6 +21596,20 @@
     "thumb": "data/images/emc/mramor_pietra_grey_212kn_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "mramor_ruskeala_65_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Мрамор Рускеала 65, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/mramor_ruskeala_65_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/mramor_ruskeala_65_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/mramor_ruskeala_65_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/mramor_ruskeala_65_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/mramor_ruskeala_65_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "mramor_ruskeala_65_mat_3000_600_28_mm_stoleshnitsa_sk",
     "name": "Мрамор Рускеала 65, мат 3000*600*28 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -21160,20 +21664,6 @@
       "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
     ],
     "thumb": "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
-  },
-  {
-    "id": "mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_u",
-    "name": "Мрамор белый 2703 CR 4200*600*38мм Столешница (У)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_u/1.webp",
-    "images": [
-      "data/images/emc/mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_u/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_u/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_u/1_thumb.webp"
   },
   {
     "id": "mramor_belyy_3027_g_3050_600_26_mm_stoleshnitsa_d_k",
@@ -21400,6 +21890,20 @@
     "thumb": "data/images/emc/oliva_zhemchuzhnaya_120_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "oliva_zhemchuzhnaya_120g_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Олива жемчужная 120Г, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/oliva_zhemchuzhnaya_120g_mat_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/oliva_zhemchuzhnaya_120g_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "oliva_zhemchuzhnaya_120g_mat_3000_600_38_mm_stoleshnitsa_sk",
     "name": "Олива жемчужная 120Г, мат 3000*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -21526,6 +22030,20 @@
     "thumb": "data/images/emc/orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Орех пекан 95Р, мат 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/orekh_pekan_95r_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "paladina_357_1_gl_3050kh600kh38_mm_stoleshnitsa_kedr_4",
     "name": "Паладина 357/1 Гл. 3050х600х38 мм  Столешница (Кедр) /4",
     "category": "Столешницы: Россия",
@@ -21552,6 +22070,34 @@
       "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Паладина белая 263, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
+    "id": "paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Паладина белая 263, гл 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "paladina_svetlaya_3061_g_3050_600_26_mm_stoleshnitsa_d_",
@@ -21608,6 +22154,20 @@
       "data/images/emc/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Полярная звезда 296Л мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/polyarnaya_zvezda_296l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "rambla_134_mat_3000_600_28_mm_stoleshnitsa_sk",
@@ -21778,6 +22338,20 @@
     "thumb": "data/images/emc/seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Серый Каспий 77,  мат 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/seryy_kaspiy_77_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "seryy_stromboli_7351_kr_3050_600_28_mm_stoleshnitsa_kedr_1",
     "name": "Серый Стромболи 7351/КР 3050*600*28 мм Столешница (Кедр)/1",
     "category": "Столешницы: Россия",
@@ -21834,6 +22408,20 @@
     "thumb": "data/images/emc/seryy_kaspiy_77_gl_3000_600_28_mm_stoleshnitsa_sk_1/1_thumb.webp"
   },
   {
+    "id": "seryy_kaspiy_77_gl_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Серый каспий 77, гл 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/seryy_kaspiy_77_gl_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/seryy_kaspiy_77_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/seryy_kaspiy_77_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/seryy_kaspiy_77_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/seryy_kaspiy_77_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "seryy_kaspiy_77_gl_3000_600_38_mm_stoleshnitsa_sk",
     "name": "Серый каспий 77, гл 3000*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -21846,6 +22434,20 @@
       "data/images/emc/seryy_kaspiy_77_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/seryy_kaspiy_77_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "seryy_kaspiy_77_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Серый каспий 77, мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/seryy_kaspiy_77_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/seryy_kaspiy_77_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/seryy_kaspiy_77_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/seryy_kaspiy_77_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/seryy_kaspiy_77_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "skala_209slu_mat_4200_600_38_mm_stoleshnitsa_sk",
@@ -22100,6 +22702,20 @@
     "thumb": "data/images/emc/chernaya_bronza_22_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "chernoe_serebro_21_gl_3000_600_25_mm_stoleshnitsa_etalon_sk",
+    "name": "Черное серебро 21, гл 3000*600*25 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/chernoe_serebro_21_gl_3000_600_25_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/chernoe_serebro_21_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/chernoe_serebro_21_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/chernoe_serebro_21_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/chernoe_serebro_21_gl_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_sk",
     "name": "Черное серебро 21, гл 3000*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -22114,6 +22730,20 @@
     "thumb": "data/images/emc/chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Черное серебро 21, гл 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/chernoe_serebro_21_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_sk",
     "name": "Черное серебро 21, гл 4200*600*38 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -22126,6 +22756,20 @@
       "data/images/emc/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Черное серебро 21, гл 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/chernoe_serebro_21_gl_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "chernoe_serebro_4060_m_3050_600_26_mm_stoleshnitsa_d_k",
@@ -22240,20 +22884,6 @@
     "thumb": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
   },
   {
-    "id": "shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
-    "name": "Шелковый камень К349 BS 3050*600*38мм Столешница (Ультрадизайн)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn.html",
-    "image": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
-    "images": [
-      "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
-  },
-  {
     "id": "eteriya_3086_m_3050_600_26_mm_stoleshnitsa_d_",
     "name": "Этерия 3086 М 3050*600*26 мм  Столешница (Д)",
     "category": "Столешницы: Россия",
@@ -22296,6 +22926,20 @@
     "thumb": "data/images/emc/etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Этория 293Л мат 3000*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/etoriya_293l_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+  },
+  {
     "id": "etoriya_293l_mat_3000_600_28_mm_stoleshnitsa_sk",
     "name": "Этория 293Л, мат 3000*600*28 мм Столешница (ск)",
     "category": "Столешницы: Россия",
@@ -22308,6 +22952,20 @@
       "data/images/emc/etoriya_293l_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/etoriya_293l_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
+  },
+  {
+    "id": "etoriya_293l_mat_4200_600_38_mm_stoleshnitsa_etalon_sk",
+    "name": "Этория 293Л, мат 4200*600*38 мм Столешница ЭТАЛОН (ск)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/etoriya_293l_mat_4200_600_38_mm_stoleshnitsa_etalon_sk.html",
+    "image": "data/images/emc/etoriya_293l_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp",
+    "images": [
+      "data/images/emc/etoriya_293l_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/etoriya_293l_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/etoriya_293l_mat_4200_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
     "id": "adilet_3d-cotton-1",
