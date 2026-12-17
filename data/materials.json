@@ -10472,6 +10472,20 @@
     "thumb": "data/images/emc/ldsp_belyy_pory_dereva_0101_pr_2_50kh1_83_16mm/1_thumb.webp"
   },
   {
+    "id": "ldsp_belyy_pory_dereva_0101_pr_2500kh1830kh16mm_ultradizayn",
+    "name": "ЛДСП Белый (поры дерева)  0101 PR 2500х1830х16мм (Ультрадизайн)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_belyy_pory_dereva_0101_pr_2500kh1830kh16mm_ultradizayn.html",
+    "image": "data/images/emc/ldsp_belyy_pory_dereva_0101_pr_2500kh1830kh16mm_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/ldsp_belyy_pory_dereva_0101_pr_2500kh1830kh16mm_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_belyy_pory_dereva_0101_pr_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_belyy_pory_dereva_0101_pr_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
+  },
+  {
     "id": "ldsp_belyy_0110_sm_2750_1830_16mm_gladkiy_igorevskiy_f_l",
     "name": "ЛДСП Белый 0110 SM 2750*1830*16мм (гладкий) (Игоревский ф-л)",
     "category": "ЛДСП: Россия",
@@ -10512,6 +10526,20 @@
       "data/images/emc/ldsp_belyy_loft_u_15_651070_110_lf/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_belyy_loft_u_15_651070_110_lf/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_belyy_o_lmt",
+    "name": "ЛДСП Белый О  (ЛМТ)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_belyy_o_lmt.html",
+    "image": "data/images/emc/ldsp_belyy_o_lmt/1.webp",
+    "images": [
+      "data/images/emc/ldsp_belyy_o_lmt/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_belyy_o_lmt/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_belyy_o_lmt/1_thumb.webp"
   },
   {
     "id": "ldsp_belyy_o_lmt_vlagostoykaya",
@@ -11074,6 +11102,20 @@
     "thumb": "data/images/emc/ldsp_gikori_dzhekson_svetlyy_2750_1830_16mm_ems_k/1_thumb.webp"
   },
   {
+    "id": "ldsp_gikori_dzhekson_temnyy_2_75_1_83_16mm_ems",
+    "name": "ЛДСП Гикори Джексон темный 2,75*1,83*16мм (ЕМС)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_gikori_dzhekson_temnyy_2_75_1_83_16mm_ems.html",
+    "image": "data/images/emc/ldsp_gikori_dzhekson_temnyy_2_75_1_83_16mm_ems/1.webp",
+    "images": [
+      "data/images/emc/ldsp_gikori_dzhekson_temnyy_2_75_1_83_16mm_ems/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_gikori_dzhekson_temnyy_2_75_1_83_16mm_ems/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_gikori_dzhekson_temnyy_2_75_1_83_16mm_ems/1_thumb.webp"
+  },
+  {
     "id": "ldsp_gikori_kingston_579_wml2_8_2_07_16mm",
     "name": "ЛДСП Гикори Кингстон 579 WML2,8*2,07*16мм",
     "category": "ЛДСП: Россия",
@@ -11508,20 +11550,6 @@
     "thumb": "data/images/emc/ldsp_dub_votan_r_2_75kh1_83_10mm_lmt/1_thumb.webp"
   },
   {
-    "id": "ldsp_dub_votan_r_lmt",
-    "name": "ЛДСП Дуб Вотан R (ЛМТ)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_votan_r_lmt.html",
-    "image": "data/images/emc/ldsp_dub_votan_r_lmt/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_votan_r_lmt/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_votan_r_lmt/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_votan_r_lmt/1_thumb.webp"
-  },
-  {
     "id": "ldsp_dub_votan_u_2167_pr",
     "name": "ЛДСП Дуб Вотан U 2167 PR",
     "category": "ЛДСП: Россия",
@@ -11898,20 +11926,6 @@
       "https://www.em-c.kz/bitrix/templates/aspro_max/images/svg/noimage_product.svg"
     ],
     "thumb": "https://www.em-c.kz/bitrix/templates/aspro_max/images/svg/noimage_product.svg"
-  },
-  {
-    "id": "ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp",
-    "name": "ЛДСП Дуб Крафт табачный К 004 PW 2750х1830х16мм (Ультрадекор ДСП)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp.html",
-    "image": "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_kraft_tabachnyy_k_004_pw_2750kh1830kh16mm_ultradekor_dsp/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_monastyrskiy_ems",
@@ -13244,6 +13258,20 @@
     "thumb": "data/images/emc/ldsp_olkha_naturalnaya_chfmk/1_thumb.webp"
   },
   {
+    "id": "ldsp_oniks_chfmk",
+    "name": "ЛДСП Оникс  (ЧФМК)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_oniks_chfmk.html",
+    "image": "data/images/emc/ldsp_oniks_chfmk/1.webp",
+    "images": [
+      "data/images/emc/ldsp_oniks_chfmk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_oniks_chfmk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_oniks_chfmk/1_thumb.webp"
+  },
+  {
     "id": "ldsp_oniks_817_ro_2_8_2_07_16mm",
     "name": "ЛДСП Оникс 817 РО 2,8*2,07*16мм",
     "category": "ЛДСП: Россия",
@@ -13438,20 +13466,6 @@
       "data/images/emc/ldsp_orekh_neapol_w_lmt/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_orekh_neapol_w_lmt/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_orekh_ekko_9459_pr_2_50kh1_83_16mm",
-    "name": "ЛДСП Орех экко  9459 PR 2,50х1,83 16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_orekh_ekko_9459_pr_2_50kh1_83_16mm.html",
-    "image": "data/images/emc/ldsp_orekh_ekko_9459_pr_2_50kh1_83_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_orekh_ekko_9459_pr_2_50kh1_83_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_orekh_ekko_9459_pr_2_50kh1_83_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_orekh_ekko_9459_pr_2_50kh1_83_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_orinoko_r_lmt",
@@ -14056,20 +14070,6 @@
     "thumb": "data/images/emc/ldsp_sosna_murmanskaya_snezhnaya_d_339_f02_2800kh2070kh16mm_std/1_thumb.webp"
   },
   {
-    "id": "ldsp_sosna_randers_540_wml2_8_2_07_16mm",
-    "name": "ЛДСП Сосна Рандерс 540 WML2,8*2,07*16мм",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_sosna_randers_540_wml2_8_2_07_16mm.html",
-    "image": "data/images/emc/ldsp_sosna_randers_540_wml2_8_2_07_16mm/1.webp",
-    "images": [
-      "data/images/emc/ldsp_sosna_randers_540_wml2_8_2_07_16mm/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_sosna_randers_540_wml2_8_2_07_16mm/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_sosna_randers_540_wml2_8_2_07_16mm/1_thumb.webp"
-  },
-  {
     "id": "ldsp_sosna_santorini_w_lmt",
     "name": "ЛДСП Сосна Санторини W (ЛМТ)",
     "category": "ЛДСП: Россия",
@@ -14420,6 +14420,20 @@
     "thumb": "data/images/emc/ldsp_tsement_k_lmt/1_thumb.webp"
   },
   {
+    "id": "ldsp_tsement_svetlyy_chfmk",
+    "name": "ЛДСП Цемент светлый (ЧФМК)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_tsement_svetlyy_chfmk.html",
+    "image": "data/images/emc/ldsp_tsement_svetlyy_chfmk/1.webp",
+    "images": [
+      "data/images/emc/ldsp_tsement_svetlyy_chfmk/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_tsement_svetlyy_chfmk/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_tsement_svetlyy_chfmk/1_thumb.webp"
+  },
+  {
     "id": "ldsp_tsement_svetlyy_u_3719_re",
     "name": "ЛДСП Цемент светлый U 3719 РЕ",
     "category": "ЛДСП: Россия",
@@ -14600,6 +14614,20 @@
       "data/images/emc/ldsp_enigma_871_re_2_8_2_07_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_enigma_871_re_2_8_2_07_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_yasen_r_lmt",
+    "name": "ЛДСП Ясень R  (ЛМТ)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_yasen_r_lmt.html",
+    "image": "data/images/emc/ldsp_yasen_r_lmt/1.webp",
+    "images": [
+      "data/images/emc/ldsp_yasen_r_lmt/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_yasen_r_lmt/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_yasen_r_lmt/1_thumb.webp"
   },
   {
     "id": "ldsp_yasen_w_lmt",
@@ -15181,7 +15209,7 @@
     "id": "kira_457091594202",
     "name": "Алатау KZ03 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/457091594202-alatau-kz03-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/457091594202-alatau-kz03-mat",
     "image": "data/images/kira/kira_457091594202/1.webp",
     "images": [
       "data/images/kira/kira_457091594202/1.webp",
@@ -15245,7 +15273,7 @@
     "id": "kira_407195861672",
     "name": "Арал KZ04 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/407195861672-aral-kz04-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/407195861672-aral-kz04-mat",
     "image": "data/images/kira/kira_407195861672/1.webp",
     "images": [
       "data/images/kira/kira_407195861672/1.webp",
@@ -15261,7 +15289,7 @@
     "id": "kira_395912573502",
     "name": "Байконур KZ11 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/395912573502-baikonur-kz11-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/395912573502-baikonur-kz11-mat",
     "image": "data/images/kira/kira_395912573502/1.webp",
     "images": [
       "data/images/kira/kira_395912573502/1.webp",
@@ -15277,7 +15305,7 @@
     "id": "kira_330209371572",
     "name": "Балхаш KZ10 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/330209371572-balhash-kz10-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/330209371572-balhash-kz10-mat",
     "image": "data/images/kira/kira_330209371572/1.webp",
     "images": [
       "data/images/kira/kira_330209371572/1.webp",
@@ -15293,7 +15321,7 @@
     "id": "kira_381661290262",
     "name": "Батыс KZ18 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/381661290262-batis-kz18-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/381661290262-batis-kz18-mat",
     "image": "data/images/kira/kira_381661290262/1.webp",
     "images": [
       "data/images/kira/kira_381661290262/1.webp",
@@ -15309,7 +15337,7 @@
     "id": "kira_296838798552",
     "name": "Баянаул KZ06 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/296838798552-bayanaul-kz06-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/296838798552-bayanaul-kz06-mat",
     "image": "data/images/kira/kira_296838798552/1.webp",
     "images": [
       "data/images/kira/kira_296838798552/1.webp",
@@ -15325,7 +15353,7 @@
     "id": "kira_386472219722",
     "name": "Белая JS9029-28 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/386472219722-belaya-js9029-28-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/386472219722-belaya-js9029-28-mat",
     "image": "data/images/kira/kira_386472219722/1.webp",
     "images": [
       "data/images/kira/kira_386472219722/1.webp",
@@ -15373,7 +15401,7 @@
     "id": "kira_193416922682",
     "name": "Ваниль BS мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/193416922682-vanil-bs-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/193416922682-vanil-bs-mat",
     "image": "data/images/kira/kira_193416922682/1.webp",
     "images": [
       "data/images/kira/kira_193416922682/1.webp",
@@ -15389,7 +15417,7 @@
     "id": "kira_673443498732",
     "name": "Ваниль JS9054 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/673443498732-vanil-js9054-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/673443498732-vanil-js9054-mat",
     "image": "data/images/kira/kira_673443498732/1.webp",
     "images": [
       "data/images/kira/kira_673443498732/1.webp",
@@ -15453,7 +15481,7 @@
     "id": "kira_100757134082",
     "name": "Графит JS9059 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/100757134082-grafit-js9059-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/100757134082-grafit-js9059-mat",
     "image": "data/images/kira/kira_100757134082/1.webp",
     "images": [
       "data/images/kira/kira_100757134082/1.webp",
@@ -15597,7 +15625,7 @@
     "id": "kira_595640532092",
     "name": "Жаркент KZ17 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/595640532092-zharkent-kz17-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/595640532092-zharkent-kz17-mat",
     "image": "data/images/kira/kira_595640532092/1.webp",
     "images": [
       "data/images/kira/kira_595640532092/1.webp",
@@ -15613,7 +15641,7 @@
     "id": "kira_790452622882",
     "name": "Зайсан KZ05 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/790452622882-zaisan-kz05-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/790452622882-zaisan-kz05-mat",
     "image": "data/images/kira/kira_790452622882/1.webp",
     "images": [
       "data/images/kira/kira_790452622882/1.webp",
@@ -15645,7 +15673,7 @@
     "id": "kira_187477690362",
     "name": "Капучино JS9056 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/187477690362-kapuchino-js9056-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/187477690362-kapuchino-js9056-mat",
     "image": "data/images/kira/kira_187477690362/1.webp",
     "images": [
       "data/images/kira/kira_187477690362/1.webp",
@@ -15661,7 +15689,7 @@
     "id": "kira_906984585402",
     "name": "Каспий KZ07 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/906984585402-kaspii-kz07-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/906984585402-kaspii-kz07-mat",
     "image": "data/images/kira/kira_906984585402/1.webp",
     "images": [
       "data/images/kira/kira_906984585402/1.webp",
@@ -15677,7 +15705,7 @@
     "id": "kira_888204368702",
     "name": "Кварц JS9055 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/888204368702-kvarts-js9055-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/888204368702-kvarts-js9055-mat",
     "image": "data/images/kira/kira_888204368702/1.webp",
     "images": [
       "data/images/kira/kira_888204368702/1.webp",
@@ -15709,7 +15737,7 @@
     "id": "kira_633496269602",
     "name": "Крем-брюле JS9052-28 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/633496269602-krem-bryule-js9052-28-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/633496269602-krem-bryule-js9052-28-mat",
     "image": "data/images/kira/kira_633496269602/1.webp",
     "images": [
       "data/images/kira/kira_633496269602/1.webp",
@@ -15789,7 +15817,7 @@
     "id": "kira_914483768092",
     "name": "Медеу KZ09 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/914483768092-medeu-kz09-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/914483768092-medeu-kz09-mat",
     "image": "data/images/kira/kira_914483768092/1.webp",
     "images": [
       "data/images/kira/kira_914483768092/1.webp",
@@ -15837,7 +15865,7 @@
     "id": "kira_896024659442",
     "name": "Молоко JS9053 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/896024659442-moloko-js9053-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/896024659442-moloko-js9053-mat",
     "image": "data/images/kira/kira_896024659442/1.webp",
     "images": [
       "data/images/kira/kira_896024659442/1.webp",
@@ -15885,7 +15913,7 @@
     "id": "kira_328012623292",
     "name": "Окжетпес KZ19 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/328012623292-okzhetpes-kz19-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/328012623292-okzhetpes-kz19-mat",
     "image": "data/images/kira/kira_328012623292/1.webp",
     "images": [
       "data/images/kira/kira_328012623292/1.webp",
@@ -15901,7 +15929,7 @@
     "id": "kira_932586498872",
     "name": "Олива JS9060 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/932586498872-oliva-js9060-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/932586498872-oliva-js9060-mat",
     "image": "data/images/kira/kira_932586498872/1.webp",
     "images": [
       "data/images/kira/kira_932586498872/1.webp",
@@ -15981,7 +16009,7 @@
     "id": "kira_595006318242",
     "name": "Отрар KZ12 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/595006318242-otrar-kz12-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/595006318242-otrar-kz12-mat",
     "image": "data/images/kira/kira_595006318242/1.webp",
     "images": [
       "data/images/kira/kira_595006318242/1.webp",
@@ -16061,7 +16089,7 @@
     "id": "kira_889629102452",
     "name": "Рахат KZ16 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/889629102452-rahat-kz16-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/889629102452-rahat-kz16-mat",
     "image": "data/images/kira/kira_889629102452/1.webp",
     "images": [
       "data/images/kira/kira_889629102452/1.webp",
@@ -16125,7 +16153,7 @@
     "id": "kira_247655017842",
     "name": "Сарыарка KZ02 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/247655017842-sariarka-kz02-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/247655017842-sariarka-kz02-mat",
     "image": "data/images/kira/kira_247655017842/1.webp",
     "images": [
       "data/images/kira/kira_247655017842/1.webp",
@@ -16141,7 +16169,7 @@
     "id": "kira_108760943062",
     "name": "Серый JS9058 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/108760943062-serii-js9058-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/108760943062-serii-js9058-mat",
     "image": "data/images/kira/kira_108760943062/1.webp",
     "images": [
       "data/images/kira/kira_108760943062/1.webp",
@@ -16237,7 +16265,7 @@
     "id": "kira_875306808812",
     "name": "Сталь JS9057 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/875306808812-stal-js9057-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/875306808812-stal-js9057-mat",
     "image": "data/images/kira/kira_875306808812/1.webp",
     "images": [
       "data/images/kira/kira_875306808812/1.webp",
@@ -16285,7 +16313,7 @@
     "id": "kira_896379499292",
     "name": "Тянь-Шань KZ08 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/896379499292-tyan-shan-kz08-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/896379499292-tyan-shan-kz08-mat",
     "image": "data/images/kira/kira_896379499292/1.webp",
     "images": [
       "data/images/kira/kira_896379499292/1.webp",
@@ -16301,7 +16329,7 @@
     "id": "kira_143017296162",
     "name": "Устюрт KZ13 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/143017296162-ustyurt-kz13-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/143017296162-ustyurt-kz13-mat",
     "image": "data/images/kira/kira_143017296162/1.webp",
     "images": [
       "data/images/kira/kira_143017296162/1.webp",
@@ -16317,7 +16345,7 @@
     "id": "kira_533171262382",
     "name": "Хан-Тенгри KZ15 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/533171262382-han-tengri-kz15-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/533171262382-han-tengri-kz15-mat",
     "image": "data/images/kira/kira_533171262382/1.webp",
     "images": [
       "data/images/kira/kira_533171262382/1.webp",
@@ -16333,7 +16361,7 @@
     "id": "kira_731321151332",
     "name": "Хан-Шатыр KZ14 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/731321151332-han-shatir-kz14-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/731321151332-han-shatir-kz14-mat",
     "image": "data/images/kira/kira_731321151332/1.webp",
     "images": [
       "data/images/kira/kira_731321151332/1.webp",
@@ -16349,7 +16377,7 @@
     "id": "kira_678580133552",
     "name": "Черная JS9013-28 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/678580133552-chernaya-js9013-28-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/678580133552-chernaya-js9013-28-mat",
     "image": "data/images/kira/kira_678580133552/1.webp",
     "images": [
       "data/images/kira/kira_678580133552/1.webp",
@@ -16381,7 +16409,7 @@
     "id": "kira_224608125962",
     "name": "Шагрень Авокадо мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/224608125962-shagren-avokado-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/224608125962-shagren-avokado-mat",
     "image": "data/images/kira/kira_224608125962/1.webp",
     "images": [
       "data/images/kira/kira_224608125962/1.webp",
@@ -16397,7 +16425,7 @@
     "id": "kira_803001386022",
     "name": "Шагрень Латте мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-js1/tproduct/803001386022-shagren-latte-mat",
+    "url": "https://kira-group.kz/pvc-js/tproduct/803001386022-shagren-latte-mat",
     "image": "data/images/kira/kira_803001386022/1.webp",
     "images": [
       "data/images/kira/kira_803001386022/1.webp",
@@ -16413,7 +16441,7 @@
     "id": "kira_787084261102",
     "name": "Шымбулак KZ01 мат.",
     "category": "ПВХ плёнка: KIRA Матовое",
-    "url": "https://kira-group.kz/pvc-antiscratchkz1/tproduct/787084261102-shimbulak-kz01-mat",
+    "url": "https://kira-group.kz/pvc-antiscratchkz/tproduct/787084261102-shimbulak-kz01-mat",
     "image": "data/images/kira/kira_787084261102/1.webp",
     "images": [
       "data/images/kira/kira_787084261102/1.webp",
@@ -19720,20 +19748,6 @@
     "thumb": "data/images/emc/bosko_3118_1_gl_3050kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
   },
   {
-    "id": "braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k",
-    "name": "Браун стоун 930 Г 3050*600*38мм Столешница (Д)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k.html",
-    "image": "data/images/emc/braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k/1.webp",
-    "images": [
-      "data/images/emc/braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/braun_stoun_930_g_3050_600_38mm_stoleshnitsa_d_k/1_thumb.webp"
-  },
-  {
     "id": "brilliant_belyy_400b_mat_3000_600_25_mm_stoleshnitsa_etalon_sk",
     "name": "Бриллиант белый 400Б, мат 3000*600*25 мм Столешница ЭТАЛОН (ск)",
     "category": "Столешницы: Россия",
@@ -19816,20 +19830,6 @@
       "data/images/emc/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/veneto_svetlyy_246sn_mat_3000_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
-  },
-  {
-    "id": "veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk",
-    "name": "Венето светлый 246SN, мат 4200*600*38 мм Столешница ЭТАЛОН ПЛЮС (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk.html",
-    "image": "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp",
-    "images": [
-      "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/veneto_svetlyy_246sn_mat_4200_600_38_mm_stoleshnitsa_etalon_plyus_sk/1_thumb.webp"
   },
   {
     "id": "versal190_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
@@ -20210,18 +20210,18 @@
     "thumb": "data/images/emc/dub_delano_naturalnyy_2094_tl_3050kh600kh38_mm_stoleshnitsa_kedr_1/1_thumb.webp"
   },
   {
-    "id": "dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_u",
-    "name": "Дуб Кера 2714 CR 3050*600*38мм Столешница (У)",
+    "id": "dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Дуб Кера 2714 CR 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_u/1.webp",
+    "url": "https://www.em-c.kz/catalog/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
     "images": [
-      "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_u/1.webp"
+      "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
     ],
     "thumbs": [
-      "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+      "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
     ],
-    "thumb": "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+    "thumb": "data/images/emc/dub_kera_2714_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "dub_kera_2714_cr_4200_600_38mm_stoleshnitsa_u",
@@ -20322,18 +20322,18 @@
     "thumb": "data/images/emc/dub_niagara_30p_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
-    "id": "dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_u",
-    "name": "Дуб Самдал С511 BS 3050*600*38мм Столешница (У)",
+    "id": "dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Дуб Самдал С511 BS 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_u/1.webp",
+    "url": "https://www.em-c.kz/catalog/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
     "images": [
-      "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_u/1.webp"
+      "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
     ],
     "thumbs": [
-      "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+      "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
     ],
-    "thumb": "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+    "thumb": "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "dub_samdal_s511_bs_4200_600_38mm_stoleshnitsa_ultradizayn",
@@ -20376,20 +20376,6 @@
       "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
-  },
-  {
-    "id": "dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
-    "name": "Дуб Сонома Светлый 3025 BS 3050*600*38мм Столешница (Ультрадизайн)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn.html",
-    "image": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
-    "images": [
-      "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_ultradizayn",
@@ -20838,20 +20824,6 @@
       "data/images/emc/kastillo_temnyy_946_1_gl_4100kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
     ],
     "thumb": "data/images/emc/kastillo_temnyy_946_1_gl_4100kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
-  },
-  {
-    "id": "korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk",
-    "name": "Королевский опал 183, гл 3000*600*28 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
     "id": "korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_sk",
@@ -21372,18 +21344,18 @@
     "thumb": "data/images/emc/mramor_markvina_belyy_2710_cr_4200_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
-    "id": "mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_u",
-    "name": "Мрамор Марквина Белый 2710 CR 3050*600*38мм Столешница (У)",
+    "id": "mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Мрамор Марквина Белый 2710 CR 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_u/1.webp",
+    "url": "https://www.em-c.kz/catalog/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
     "images": [
-      "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_u/1.webp"
+      "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
     ],
     "thumbs": [
-      "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+      "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
     ],
-    "thumb": "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+    "thumb": "data/images/emc/mramor_markvina_belyy_2710_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "mramor_markvina_belyy_3028_g_3050_600_26_mm_stoleshnitsa_d_k",
@@ -21638,18 +21610,18 @@
     "thumb": "data/images/emc/mramor_bezhevyy_svetlyy_3038_m_3050_600_26_mm_stoleshnitsa_d_k/1_thumb.webp"
   },
   {
-    "id": "mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u",
-    "name": "Мрамор белый 2703 CR 3050*600*38мм Столешница (У)",
+    "id": "mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Мрамор белый 2703 CR 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u/1.webp",
+    "url": "https://www.em-c.kz/catalog/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
     "images": [
-      "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u/1.webp"
+      "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
     ],
     "thumbs": [
-      "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+      "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
     ],
-    "thumb": "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+    "thumb": "data/images/emc/mramor_belyy_2703_cr_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "mramor_belyy_2703_cr_4200_600_38mm_stoleshnitsa_ultradizayn",
@@ -22086,20 +22058,6 @@
     "thumb": "data/images/emc/paladina_belaya_263_gl_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
   },
   {
-    "id": "paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk",
-    "name": "Паладина белая 263, гл 4200*600*38 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
-  },
-  {
     "id": "paladina_belaya_263_gl_4200_600_38_mm_stoleshnitsa_etalon_sk",
     "name": "Паладина белая 263, гл 4200*600*38 мм Столешница ЭТАЛОН (ск)",
     "category": "Столешницы: Россия",
@@ -22394,18 +22352,18 @@
     "thumb": "data/images/emc/seryy_stromboli_7351_kr_3050kh600kh38_mm_stoleshnitsa_kedr_1/1_thumb.webp"
   },
   {
-    "id": "seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_u",
-    "name": "Серый графит 0162 BS НD 3050*600*38мм Столешница (У)",
+    "id": "seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Серый графит 0162 BS НD 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_u/1.webp",
+    "url": "https://www.em-c.kz/catalog/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
     "images": [
-      "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_u/1.webp"
+      "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
     ],
     "thumbs": [
-      "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+      "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
     ],
-    "thumb": "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+    "thumb": "data/images/emc/seryy_grafit_0162_bs_nd_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "seryy_kaspiy_77_gl_3000_600_28_mm_stoleshnitsa_sk_1",
@@ -22882,20 +22840,6 @@
       "data/images/emc/chyernyy_1021_k_3050kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
     ],
     "thumb": "data/images/emc/chyernyy_1021_k_3050kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
-  },
-  {
-    "id": "shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u",
-    "name": "Шелковый камень К349 BS 3050*600*38мм Столешница (У)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u.html",
-    "image": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u/1.webp",
-    "images": [
-      "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
   },
   {
     "id": "shelkovyy_kamen_k349_bs_4200_600_38mm_stoleshnitsa_ultradizayn",
