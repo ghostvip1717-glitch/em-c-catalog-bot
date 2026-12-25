@@ -11900,6 +11900,20 @@
     "thumb": "data/images/emc/ldsp_dub_kraft_zolotoy_k_003_pw_2500kh1830kh16mm_ultradizayn/1_thumb.webp"
   },
   {
+    "id": "ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm",
+    "name": "ЛДСП Дуб Крафт серый К 002 PW 2,75х1,83 16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm.html",
+    "image": "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg",
+    "images": [
+      "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg"
+    ],
+    "thumbs": [
+      "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg"
+    ],
+    "thumb": "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg"
+  },
+  {
     "id": "ldsp_dub_kraft_seryy_k_002_pw_2500kh1830kh16mm_ultradizayn",
     "name": "ЛДСП Дуб Крафт серый К 002 PW 2500х1830х16мм (Ультрадизайн)",
     "category": "ЛДСП: Россия",
@@ -12082,20 +12096,6 @@
     "thumb": "data/images/emc/ldsp_dub_sendi_d_lmt/1_thumb.webp"
   },
   {
-    "id": "ldsp_dub_tango_g_705_sn_2800kh2070kh16mm_ultradizayn",
-    "name": "ЛДСП Дуб Танго G 705 SN 2800х2070х16мм (Ультрадизайн)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_dub_tango_g_705_sn_2800kh2070kh16mm_ultradizayn.html",
-    "image": "data/images/emc/ldsp_dub_tango_g_705_sn_2800kh2070kh16mm_ultradizayn/1.webp",
-    "images": [
-      "data/images/emc/ldsp_dub_tango_g_705_sn_2800kh2070kh16mm_ultradizayn/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_dub_tango_g_705_sn_2800kh2070kh16mm_ultradizayn/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_dub_tango_g_705_sn_2800kh2070kh16mm_ultradizayn/1_thumb.webp"
-  },
-  {
     "id": "ldsp_dub_fokstrot_g_706_sn_2_8_2_07_16mm",
     "name": "ЛДСП Дуб Фокстрот G 706 SN  2,8*2,07 16мм",
     "category": "ЛДСП: Россия",
@@ -12122,6 +12122,20 @@
       "data/images/emc/ldsp_dub_fristayl_g_704_sn_2_8_2_07_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_dub_fristayl_g_704_sn_2_8_2_07_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_dub_fristayl_g_704_sn_2800_2070_16mm_ultradekor_dsp",
+    "name": "ЛДСП Дуб Фристайл G 704 SN  2800*2070*16мм (Ультрадекор ДСП)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_dub_fristayl_g_704_sn_2800_2070_16mm_ultradekor_dsp.html",
+    "image": "data/images/emc/ldsp_dub_fristayl_g_704_sn_2800_2070_16mm_ultradekor_dsp/1.webp",
+    "images": [
+      "data/images/emc/ldsp_dub_fristayl_g_704_sn_2800_2070_16mm_ultradekor_dsp/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_dub_fristayl_g_704_sn_2800_2070_16mm_ultradekor_dsp/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_dub_fristayl_g_704_sn_2800_2070_16mm_ultradekor_dsp/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_kharbor_zolotoy_k_361_pw_2_8_2_07_16mm",
@@ -13034,6 +13048,20 @@
     "thumb": "data/images/emc/ldsp_lyen_tverskoy_seryy_f_404_t01_2800kh2070kh16mm_std/1_thumb.webp"
   },
   {
+    "id": "ldsp_marsala_s_911_bs_2800_2070_16mm_ultradekor_dsp",
+    "name": "ЛДСП Марсала С 911 BS 2800*2070*16мм (Ультрадекор ДСП)",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_marsala_s_911_bs_2800_2070_16mm_ultradekor_dsp.html",
+    "image": "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm_ultradekor_dsp/1.webp",
+    "images": [
+      "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm_ultradekor_dsp/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm_ultradekor_dsp/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_marsala_s_911_bs_2800_2070_16mm_ultradekor_dsp/1_thumb.webp"
+  },
+  {
     "id": "ldsp_martsipan_k_lmt",
     "name": "ЛДСП Марципан К (ЛМТ)",
     "category": "ЛДСП: Россия",
@@ -13368,6 +13396,20 @@
       "data/images/emc/ldsp_orekh_selekt_svetlyy_k_008_pw_2_8_2_07_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_orekh_selekt_svetlyy_k_008_pw_2_8_2_07_16mm/1_thumb.webp"
+  },
+  {
+    "id": "ldsp_orekh_selekt_temnyy_k_009_pw_2_8_2_07_16mm",
+    "name": "ЛДСП Орех Селект Темный К 009 PW 2,8*2,07 16мм",
+    "category": "ЛДСП: Россия",
+    "url": "https://www.em-c.kz/catalog/ldsp_orekh_selekt_temnyy_k_009_pw_2_8_2_07_16mm.html",
+    "image": "data/images/emc/ldsp_orekh_selekt_temnyy_k_009_pw_2_8_2_07_16mm/1.webp",
+    "images": [
+      "data/images/emc/ldsp_orekh_selekt_temnyy_k_009_pw_2_8_2_07_16mm/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/ldsp_orekh_selekt_temnyy_k_009_pw_2_8_2_07_16mm/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/ldsp_orekh_selekt_temnyy_k_009_pw_2_8_2_07_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_orekh_geplankt_5648_pr_2_50kh1_83_16mm",
@@ -13788,34 +13830,6 @@
       "data/images/emc/ldsp_seryy_kamen_0112_pe_2_50kh1_83_16mm/1_thumb.webp"
     ],
     "thumb": "data/images/emc/ldsp_seryy_kamen_0112_pe_2_50kh1_83_16mm/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_seryy_kamen_0112_pe_2_75kh1_83_16mm_ultradekor_dsp",
-    "name": "ЛДСП Серый камень 0112 PЕ 2,75х1,83 16мм (Ультрадекор ДСП)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_seryy_kamen_0112_pe_2_75kh1_83_16mm_ultradekor_dsp.html",
-    "image": "data/images/emc/ldsp_seryy_kamen_0112_pe_2_75kh1_83_16mm_ultradekor_dsp/1.webp",
-    "images": [
-      "data/images/emc/ldsp_seryy_kamen_0112_pe_2_75kh1_83_16mm_ultradekor_dsp/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_seryy_kamen_0112_pe_2_75kh1_83_16mm_ultradekor_dsp/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_seryy_kamen_0112_pe_2_75kh1_83_16mm_ultradekor_dsp/1_thumb.webp"
-  },
-  {
-    "id": "ldsp_seryy_kamen_0112_re_2750_1830_16mm_shagren_igorevskiy_f_l",
-    "name": "ЛДСП Серый камень 0112 РЕ 2750*1830*16мм (шагрень) (Игоревский ф-л)",
-    "category": "ЛДСП: Россия",
-    "url": "https://www.em-c.kz/catalog/ldsp_seryy_kamen_0112_re_2750_1830_16mm_shagren_igorevskiy_f_l.html",
-    "image": "data/images/emc/ldsp_seryy_kamen_0112_re_2750_1830_16mm_shagren_igorevskiy_f_l/1.webp",
-    "images": [
-      "data/images/emc/ldsp_seryy_kamen_0112_re_2750_1830_16mm_shagren_igorevskiy_f_l/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/ldsp_seryy_kamen_0112_re_2750_1830_16mm_shagren_igorevskiy_f_l/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/ldsp_seryy_kamen_0112_re_2750_1830_16mm_shagren_igorevskiy_f_l/1_thumb.webp"
   },
   {
     "id": "ldsp_seryy_temnyy_121_chfmk",
@@ -19916,6 +19930,20 @@
     "thumb": "data/images/emc/dub_bunratti_2708_bs_4200_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
+    "id": "dub_vodan_u604_bs_3050_600_26mm_r9_stoleshnitsa_ultradizayn",
+    "name": "Дуб Водан U604 BS 3050*600*26мм R9 Столешница (Ультрадизайн)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_vodan_u604_bs_3050_600_26mm_r9_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/dub_vodan_u604_bs_3050_600_26mm_r9_stoleshnitsa_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/dub_vodan_u604_bs_3050_600_26mm_r9_stoleshnitsa_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_vodan_u604_bs_3050_600_26mm_r9_stoleshnitsa_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_vodan_u604_bs_3050_600_26mm_r9_stoleshnitsa_ultradizayn/1_thumb.webp"
+  },
+  {
     "id": "dub_vodan_u604_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
     "name": "Дуб Водан U604 BS 3050*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
@@ -19970,20 +19998,6 @@
       "data/images/emc/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_votan_111_mat_3000_600_38_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
-  },
-  {
-    "id": "dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk",
-    "name": "Дуб Вотан 111Р, мат 3000*600*28 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/dub_votan_111r_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
     "id": "dub_votan_111r_mat_3000_600_38_mm_stoleshnitsa_sk",
@@ -20182,6 +20196,20 @@
     "thumb": "data/images/emc/dub_niagara_30p_mat_3000_600_38_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
+    "id": "dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Дуб Самдал С511 BS 3050*600*38мм Столешница (Ультрадизайн)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_samdal_s511_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
+  },
+  {
     "id": "dub_samdal_s511_bs_4200_600_38mm_stoleshnitsa_ultradizayn",
     "name": "Дуб Самдал С511 BS 4200*600*38мм Столешница (Ультрадизайн)",
     "category": "Столешницы: Россия",
@@ -20222,6 +20250,20 @@
       "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
     ],
     "thumb": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_u/1_thumb.webp"
+  },
+  {
+    "id": "dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Дуб Сонома Светлый 3025 BS 3050*600*38мм Столешница (Ультрадизайн)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/dub_sonoma_svetlyy_3025_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "dub_sonoma_svetlyy_3025_bs_4200_600_38mm_stoleshnitsa_ultradizayn",
@@ -20670,20 +20712,6 @@
       "data/images/emc/kastillo_temnyy_946_1_gl_4100kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
     ],
     "thumb": "data/images/emc/kastillo_temnyy_946_1_gl_4100kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
-  },
-  {
-    "id": "korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk",
-    "name": "Королевский опал 183, гл 3000*600*28 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/korolevskiy_opal_183_gl_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
     "id": "korolevskiy_opal_183_gl_3000_600_38_mm_stoleshnitsa_sk",
@@ -21160,20 +21188,6 @@
       "data/images/emc/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
     ],
     "thumb": "data/images/emc/mramor_italyanskiy_60_mat_3000_600_25_mm_stoleshnitsa_etalon_sk/1_thumb.webp"
-  },
-  {
-    "id": "mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk",
-    "name": "Мрамор Итальянский 60, мат 3000*600*28 мм Столешница (ск)",
-    "category": "Столешницы: Россия",
-    "url": "https://www.em-c.kz/catalog/mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk.html",
-    "image": "data/images/emc/mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk/1.webp",
-    "images": [
-      "data/images/emc/mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk/1.webp"
-    ],
-    "thumbs": [
-      "data/images/emc/mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
-    ],
-    "thumb": "data/images/emc/mramor_italyanskiy_60_mat_3000_600_28_mm_stoleshnitsa_sk/1_thumb.webp"
   },
   {
     "id": "mramor_lavant_215_mat_3000_600_38_mm_stoleshnitsa_sk",
@@ -22686,6 +22700,20 @@
       "data/images/emc/chyernyy_1021_k_3050kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
     ],
     "thumb": "data/images/emc/chyernyy_1021_k_3050kh600kh38_mm_stoleshnitsa_kedr_3/1_thumb.webp"
+  },
+  {
+    "id": "shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn",
+    "name": "Шелковый камень К349 BS 3050*600*38мм Столешница (Ультрадизайн)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn.html",
+    "image": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp",
+    "images": [
+      "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/shelkovyy_kamen_k349_bs_3050_600_38mm_stoleshnitsa_ultradizayn/1_thumb.webp"
   },
   {
     "id": "shelkovyy_kamen_k349_bs_4200_600_38mm_stoleshnitsa_ultradizayn",
