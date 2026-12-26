@@ -11904,14 +11904,14 @@
     "name": "ЛДСП Дуб Крафт серый К 002 PW 2,75х1,83 16мм",
     "category": "ЛДСП: Россия",
     "url": "https://www.em-c.kz/catalog/ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm.html",
-    "image": "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg",
+    "image": "data/images/emc/ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm/1.webp",
     "images": [
-      "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg"
+      "data/images/emc/ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm/1.webp"
     ],
     "thumbs": [
-      "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg"
+      "data/images/emc/ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm/1_thumb.webp"
     ],
-    "thumb": "https://www.em-c.kz/upload/resize_cache/iblock/e6e/600_600_140cd750bba9870f18aada2478b24840a/8u0pfaepvdoij7mt9xs07nflzjpluo6y.jpg"
+    "thumb": "data/images/emc/ldsp_dub_kraft_seryy_k_002_pw_2_75kh1_83_16mm/1_thumb.webp"
   },
   {
     "id": "ldsp_dub_kraft_seryy_k_002_pw_2500kh1830kh16mm_ultradizayn",
@@ -21776,6 +21776,20 @@
       "data/images/emc/oniks_bezhevyy_svetlyy_711_g_3050_600_26_mm_stoleshnitsa_d_k/1_thumb.webp"
     ],
     "thumb": "data/images/emc/oniks_bezhevyy_svetlyy_711_g_3050_600_26_mm_stoleshnitsa_d_k/1_thumb.webp"
+  },
+  {
+    "id": "oniks_bezhevyy_svetlyy_711_g_3050_600_38mm_stoleshnitsa_dana",
+    "name": "Оникс бежевый светлый 711 Г 3050*600*38мм Столешница (ДАНА)",
+    "category": "Столешницы: Россия",
+    "url": "https://www.em-c.kz/catalog/oniks_bezhevyy_svetlyy_711_g_3050_600_38mm_stoleshnitsa_dana.html",
+    "image": "data/images/emc/oniks_bezhevyy_svetlyy_711_g_3050_600_38mm_stoleshnitsa_dana/1.webp",
+    "images": [
+      "data/images/emc/oniks_bezhevyy_svetlyy_711_g_3050_600_38mm_stoleshnitsa_dana/1.webp"
+    ],
+    "thumbs": [
+      "data/images/emc/oniks_bezhevyy_svetlyy_711_g_3050_600_38mm_stoleshnitsa_dana/1_thumb.webp"
+    ],
+    "thumb": "data/images/emc/oniks_bezhevyy_svetlyy_711_g_3050_600_38mm_stoleshnitsa_dana/1_thumb.webp"
   },
   {
     "id": "opal_svetlyy_3062_g_4200_600_38mm_stoleshnitsa_d_k",
